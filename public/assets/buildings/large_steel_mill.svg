@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="large steel mill">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f172a"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="#111827"/>
+  <rect x="7" y="7" width="50" height="9" rx="4.5" fill="#696969" opacity="0.95"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#020617" stroke-width="4"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1.5"/>
+  
+  <rect x="14" y="28" width="26" height="18" rx="3" fill="#475569"/>
+  <rect x="40" y="18" width="10" height="28" rx="3" fill="#cbd5e1"/>
+  <path d="M18 38 H36" stroke="#696969" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 32 H32" stroke="#e2e8f0" stroke-width="2" opacity="0.7"/>
+  <circle cx="45" cy="14" r="3" fill="#94a3b8" opacity="0.55"/>
+  <circle cx="41" cy="11" r="2" fill="#94a3b8" opacity="0.4"/>
+
+</svg>

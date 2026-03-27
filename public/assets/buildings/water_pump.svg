@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="water pump">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f172a"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="#111827"/>
+  <rect x="7" y="7" width="50" height="9" rx="4.5" fill="#1e90ff" opacity="0.95"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#020617" stroke-width="4"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1.5"/>
+  
+  <circle cx="24" cy="34" r="8" fill="#cbd5e1"/>
+  <circle cx="24" cy="34" r="3" fill="#475569"/>
+  <path d="M32 34 H44 V26" stroke="#1e90ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 46 C22 42 26 42 30 46" stroke="#7dd3fc" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+</svg>

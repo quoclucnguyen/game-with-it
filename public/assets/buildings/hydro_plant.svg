@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="hydro plant">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f172a"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="#111827"/>
+  <rect x="7" y="7" width="50" height="9" rx="4.5" fill="#00ced1" opacity="0.95"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#020617" stroke-width="4"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1.5"/>
+  
+  <rect x="17" y="24" width="30" height="20" rx="4" fill="#475569"/>
+  <circle cx="28" cy="34" r="7" fill="#7dd3fc"/>
+  <path d="M28 27 V41 M21 34 H35 M23 29 L33 39 M23 39 L33 29" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M41 24 V18" stroke="#00ced1" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

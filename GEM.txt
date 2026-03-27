@@ -1,0 +1,30 @@
+Xây KHO sử dụng GỖ TRÒN
+Xây ĐƯỜNG sử dụng ĐÁ
+Xây CHÒI TIỀU PHU sử dụng ĐÁ tạo ra GỖ TRÒN
+Xây MỎ ĐÁ NHỎ sử dụng GỖ TRÒN tạo ra ĐÁ
+Xây THỢ MỘC sử dụng GỖ TRÒN tạo ra TẤM VÁN từ GỖ TRÒN
+Xây LÒ THAN sử dụng ĐÁ tạo ra THAN CỦI tù GỖ TRÒN
+Xây MỎ SẮT sử dụng TẤM VÁN tạo ra QUẶNG SẮT
+Xây NHÀ MÁY LUYỆN SẮT sử dụng ĐÁ và TẤM VÁN tạo ra SẮT từ THAN CỦI VÀ QUẶNG SẮT
+Xây MỎ THAN BỀ MẶT sử dụng TẤM VÁN và SẮT tạo ra THAN ĐÁ
+Xây NHÀ MÁY THÉP NHỎ sử dụng TẤM VÁN và SẮT tạo ra THÉP từ THAN ĐÁ VÀ SẮT
+Xây TUA BIN GIÓ từ THÉP tạo ra NĂNG LƯỢNG (Lưu trữ trong ẮC QUY)
+Xây ẮC QUY từ THÉP (Các nhà máy tạo/sử dụng NĂNG LƯỢNG muốn liên kết xa - quá 1 ô- cần phải kết nối chung với ẮC QUY)
+Xây CÁP từ THÉP (Liên kết nhà máy cần sử dụng/tạo ra NĂNG LƯỢNG với ẮC QUY)
+Xây NHÀ MÁY CƯA GỖ từ TẤM VÁN và THÉP tạo ra TẤM VÁN từ NĂNG LƯỢNG (phải xây dựng trên RỪNG)
+Xây BÃI KHAI THÁC ĐÁ DĂM từ TẤM VÁN và THÉP tạo ra CÁT từ NĂNG LƯỢNG (phải xây trên ĐỒNG BẰNG hoặc BỜ BIỂN)
+Xây MỎ ĐÁ LỚN từ TẤM VÁN và THÉP tạo ra ĐÁ từ NĂNG LƯỢNG (phải xây trên NÚI)
+Xây MỎ THAN từ TẤM VÁN và THÉP tạo ra THAN ĐÁ từ NĂNG LƯỢNG (phải xây trên NÚI)
+Xây NHÀ MÁY THỦY TINH từ TẤM VÁN và THÉP tạo ra THỦY TINH từ NĂNG LƯỢNG và CÁT (phải xây trên ĐỒNG BẰNG)
+Xây MÁY BƠM NƯỚC từ THÉP và THỦY TINH tạo ra NƯỚC từ NĂNG LƯỢNG (BỜ BIỂN hoặc BIỂN)
+Xây HỒ CHỨA từ THÉP và THỦY TINH (lưu trữ NƯỚC; phải xây trên ĐỒNG BẰNG)
+Xây ỐNG DẤN CHẤT LỎNG từ THỦY TINH (liên kết nhà máy tạo/tạo ra NƯỚC với HỒ CHỨA)
+Xây NHÀ MÁY THỦY ĐIỆN từ THÉP và THỦY TINH tạo ra NĂNG LƯỢNG (phải xây trên BỜ BIỂN)
+Xây NHÀ MÁY BÊ TÔNG từ THÉP và THỦY TINH tạo ra BÊ TÔNG từ ĐÁ và CÁT và NƯỚC (phải xây trên ĐỒNG BẰNG)
+Xây NHÀ MÁY THÉP LƠN từ BÊ TÔNG và THỦY TINH tạo ra THÉP từ NĂNG LƯỢNG (phải xây trên NÚI)
+Xây NHÀ MÁY ĐIỆN THAN từ BÊ TÔNG và THỦY TINH tạo ra NĂNG LƯỢNG từ THAN ĐÁ (phải xây trên ĐỒNG BẰNG)
+Xây GIÀN KHOAN DẦU từ BÊ TÔNG và THỦY TINH tạo ra DẦU THÔ từ NĂNG LƯỢNG (phải xây trên BIỂN hoặc BỜ BIỂN)
+Xây NHÀ MÁY HÓA CHẤT từ BÊ TÔNG và THỦY TINH tạo ra NHỰA từ NĂNG LƯỢNG và DẦU THÔ và THAN ĐÁ (phải xây trên ĐỒNG BẰNG)
+Xây TẤM NĂNG LƯỢNG MẶT TRỜI từ THỦY TINH và NHỰA tạo ra NĂNG LƯỢNG
+Xây PHÒNG THÍ NGHIỆM ÉP ĐÙN từ THỦY TINH và NHỰA tạo ra SỢI THỦY TINH từ SẮT, NĂNG LƯỢNG, NƯỚC, THỦY TINH và NHỰA (phải xây trên ĐỒNG BẰNG)
+Xây PHÒNG THÍ NGHIỆM NHIỆT PHÂN từ SỢI THỦY TINH và NHỰA tạo ra SỢI CARBON từ THAN ĐÁ, NĂNG LƯỢNG, DẦU THÔ, SỢI THỦY TINH và NHỰA (phải xây trên ĐỒNG BẰNG)

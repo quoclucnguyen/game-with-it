@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="glass fiber lab">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0f172a"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="#111827"/>
+  <rect x="7" y="7" width="50" height="9" rx="4.5" fill="#e0ffff" opacity="0.95"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#020617" stroke-width="4"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1.5"/>
+  
+  <rect x="16" y="22" width="32" height="24" rx="6" fill="#dbeafe" opacity="0.92"/>
+  <path d="M22 38 C27 30 37 30 42 38" stroke="#e0ffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M22 31 C27 39 37 39 42 31" stroke="#7dd3fc" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="32" cy="27" r="3" fill="#e2e8f0"/>
+
+</svg>

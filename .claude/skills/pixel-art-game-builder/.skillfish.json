@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "pixel-art-game-builder",
+  "owner": "cooksaw",
+  "repo": "claude-skills",
+  "path": "plugins/pixel-art-game-builder/skills/pixel-art-game-builder",
+  "branch": "main",
+  "sha": "5d1b0e389409b3f86975dc3f37e3ac32a6be842a",
+  "source": "manual"
+}
